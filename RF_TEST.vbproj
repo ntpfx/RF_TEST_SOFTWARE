@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{FAA39AA1-1420-445F-B40C-BA7F3A8A8A3C}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>RF_TEST.RF_TEST_Software</StartupObject>
+    <RootNamespace>RF_TEST</RootNamespace>
+    <AssemblyName>RF_TEST</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.8.1</TargetFrameworkVersion>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>RF_TEST.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>RF_TEST.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Class_Arduino">
+      <HintPath>..\..\..\..\00.Class_Support\Class_Arduino.dll</HintPath>
+    </Reference>
+    <Reference Include="Class_AVIAT_LOG">
+      <HintPath>..\..\..\..\00.Class_Support\Class_AVIAT_LOG.dll</HintPath>
+    </Reference>
+    <Reference Include="Class_Comport">
+      <HintPath>..\..\..\..\00.Class_Support\Class_Comport.dll</HintPath>
+    </Reference>
+    <Reference Include="Class_Comport_Arduino">
+      <HintPath>..\..\..\..\00.Class_Support\Class_Comport_Arduino.dll</HintPath>
+    </Reference>
+    <Reference Include="Class_Equipments, Version=1.2.1.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\00.Class_Support\DLL_Encode\Class_Equipments.dll</HintPath>
+    </Reference>
+    <Reference Include="Class_Ini_File_Process">
+      <HintPath>..\..\..\..\00.Class_Support\Class_Ini_File_Process.dll</HintPath>
+    </Reference>
+    <Reference Include="Class_Main_Display">
+      <HintPath>..\..\..\..\00.Class_Support\Class_Main_Display.dll</HintPath>
+    </Reference>
+    <Reference Include="Class_PFS">
+      <HintPath>..\..\..\..\00.Class_Support\Class_PFS.dll</HintPath>
+    </Reference>
+    <Reference Include="Class_Power_Supply_OWON_ODP8354">
+      <HintPath>..\..\..\..\00.Class_Support\Class_Power_Supply_OWON_ODP8354.dll</HintPath>
+    </Reference>
+    <Reference Include="Class_Security">
+      <HintPath>..\..\..\..\00.Class_Support\Class_Security.dll</HintPath>
+    </Reference>
+    <Reference Include="Class_SQL_BET">
+      <HintPath>..\..\..\..\00.Class_Support\Class_SQL_BET.dll</HintPath>
+    </Reference>
+    <Reference Include="Class_Tools_TNT">
+      <HintPath>..\..\..\..\00.Class_Support\Class_Tools_TNT.dll</HintPath>
+    </Reference>
+    <Reference Include="MaterialSkin, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\Class_Program\GUI VB.NET\MaterialSkin2-master (1)\MaterialSkin-master\MaterialSkin\bin\Debug\MaterialSkin.dll</HintPath>
+    </Reference>
+    <Reference Include="MControls">
+      <HintPath>..\..\..\New Project\MControls-master\MControls-master\MControls\bin\Debug\MControls.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Class Execute\ErrorCodes.vb" />
+    <Compile Include="Class Execute\ErrorHandler.vb" />
+    <Compile Include="Class Execute\PathManager.vb" />
+    <Compile Include="Class Execute\ProfileLoader.vb" />
+    <Compile Include="Class Execute\SequenceRunner.vb" />
+    <Compile Include="Class Execute\TestEngine.vb" />
+    <Compile Include="Class Execute\TestResult.vb" />
+    <Compile Include="Class Execute\TestRowData.vb" />
+    <Compile Include="Class Execute\TestSequence.vb" />
+    <Compile Include="Class Execute\TestSessionInfo.vb" />
+    <Compile Include="Class Execute\TestStep.vb" />
+    <Compile Include="Class Helper\RelayController.vb" />
+    <Compile Include="Forms\ATSCalibrationSelectForm.Designer.vb">
+      <DependentUpon>ATSCalibrationSelectForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ATSCalibrationSelectForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Class Equipments\Class_Arduino_Comport.vb" />
+    <Compile Include="Class Equipments\Boonton5000.vb" />
+    <Compile Include="Class Helper\ClassFreq.vb" />
+    <Compile Include="Class Helper\Class_LOG.vb" />
+    <Compile Include="Class Helper\Class_Report_AVIAT.vb" />
+    <Compile Include="Class Equipments\Class_WTMK_Comport.vb" />
+    <Compile Include="Class Helper\Logger.vb" />
+    <Compile Include="Class Helper\RtpAcquireStatMeasurements.vb" />
+    <Compile Include="Forms\DiagnosticsForm.Designer.vb">
+      <DependentUpon>DiagnosticsForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\DiagnosticsForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FormBoontonTest.Designer.vb">
+      <DependentUpon>FormBoontonTest.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FormBoontonTest.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Form_MessageDialog.Designer.vb">
+      <DependentUpon>Form_MessageDialog.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Form_MessageDialog.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RF_TEST_Software.Designer.vb">
+      <DependentUpon>RF_TEST_Software.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RF_TEST_Software.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\VNACalibrationSelectForm.Designer.vb">
+      <DependentUpon>VNACalibrationSelectForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\VNACalibrationSelectForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Module_Variable.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Forms\Unit_TEST_FORM.Designer.vb">
+      <DependentUpon>Unit_TEST_FORM.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Unit_TEST_FORM.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Unit_TEST_FORM_Boonton.Designer.vb">
+      <DependentUpon>Unit_TEST_FORM_Boonton.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Unit_TEST_FORM_Boonton.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Forms\ATSCalibrationSelectForm.resx">
+      <DependentUpon>ATSCalibrationSelectForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DiagnosticsForm.resx">
+      <DependentUpon>DiagnosticsForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\FormBoontonTest.resx">
+      <DependentUpon>FormBoontonTest.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Form_MessageDialog.resx">
+      <DependentUpon>Form_MessageDialog.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RF_TEST_Software.resx">
+      <DependentUpon>RF_TEST_Software.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\VNACalibrationSelectForm.resx">
+      <DependentUpon>VNACalibrationSelectForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Unit_TEST_FORM.resx">
+      <DependentUpon>Unit_TEST_FORM.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Unit_TEST_FORM_Boonton.resx">
+      <DependentUpon>Unit_TEST_FORM_Boonton.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Config\config - Copy.ini">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="Config\config.ini">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="Config\Example.ini" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\aviat-networks-logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\barcode.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.8.1">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.8.1 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\connect_plug.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\disconnect_plug.png" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <Content Include="Image_Cal\PIC1.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Image_Cal\PIC2.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Image_Cal\PIC3.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Image_Cal\PIC4.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Image_Cal\PIC5.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Image_Cal\PIC6.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Image_Cal\PIC7.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Image_Cal\PIC8.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+</Project>
